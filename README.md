@@ -1,5 +1,5 @@
 <h1 align="center">Yetinthala Saketh</h1>
-<h3 align="center">Product Research · Growth · AI Builder · Patent Holder</h3>
+<h3 align="center">Product Research & Analytics intern · Growth · AI Builder · Patent Holder</h3>
 <p align="center"><i>Product Research Intern @ Vingo · Ex-Growth @ Sugarfit · Ex-Project Manager @ Vyuha · CS + Business (VIT × TCS)</i></p>
 
 <p align="center">
